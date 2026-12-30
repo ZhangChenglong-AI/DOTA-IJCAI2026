@@ -29,10 +29,11 @@ Note: influenced by MATLAB versions and the initialization of K-means, the clust
 If you find this code useful, please cite:
 
 ```bibtex
-@inproceedings{zhang2026dota,
-  title     = {Dual-Topology Learning with Adaptive Anchors for Multi-View Clustering},
+@inproceedings{zhang2026dualtopology,
+  title     = {Dual-topology learning with adaptive anchors for multi-view clustering},
   author    = {Zhang, Chenglong and Zhang, Chao and Zhang, Junhao and Guan, Junyi and Zhou, Xianzhong and Wang, Bo and Li, Huaxiong},
   booktitle = {Proceedings of the International Joint Conference on Artificial Intelligence},
+  pages     = {5297--5305},
   year      = {2026}
 }
 ```
